@@ -14,3 +14,5 @@ Read the [inspection summary](../reports/public/samsung-p3q.md). Carrier access 
 Before claiming a native port, require repeatable cold boot, CPU scaling, RAM stability, safe storage mounts, USB role switching, Wi-Fi reconnect, Ethernet testing, charging, battery telemetry, thermal protection and unattended SSH recovery. Record each result independently. Chipset support alone cannot establish these properties.
 
 [Phase 9 source review](../reports/public/phase-9-native-linux.md) covers the US kernel configuration, board overlays and evidence required to reopen native installation.
+
+[Phase 10 offline tests](../reports/public/phase-10-arm64.md) confirm structural overlay merges for CVCG. The stock configuration lacks devtmpfs and file handles required by systemd 257.

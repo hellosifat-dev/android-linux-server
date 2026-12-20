@@ -25,7 +25,6 @@
 *.apk
 *.exe
 *.dll
-*.elf
 *.dtb*
 .env*
 *.env
@@ -51,3 +50,8 @@ Thumbs.db
 __pycache__/
 .venv/
 node_modules/
+
+# Offline kernel research outputs
+*.ko
+*.o
+*.elf

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Phase 9 · 2026-12-21
+
+- Rechecked SM-G998U binary 5 lock state and documented native boot requirements.
+- Identified US CVCG kernel sources and seven overlay revisions. BULJ compatibility remains unknown.
+- Corrected the description of the p3q recovery repository.
+
 ### Added on 2026-12-21
 
 - Established the public repository, MIT license, contribution policy and privacy checks.

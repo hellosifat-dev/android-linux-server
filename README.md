@@ -1,12 +1,12 @@
 # Android Linux Server
 
-Can a spare Android phone take work off a Linux server? This project documents how to evaluate that question without changing the phone's boot chain.
+Can a phone cold-boot Linux and serve as an ARM64 worker? [Phase 9](reports/public/phase-9-native-linux.md) found US kernel sources for a related Samsung build. An authorized native boot path on SM-G998U binary 5 remains unverified.
 
 **Status · Research and design.** The repository contains compatibility notes and repository checks. No worker, controller or installer has shipped.
 
 | Device | Evidence | Recommendation |
 | --- | --- | --- |
-| [Samsung p3q](devices/samsung-p3q/README.md) | Stock Android inspected over USB | Evaluate a non-root worker |
+| [Samsung p3q](devices/samsung-p3q/README.md) | Stock Android inspected over USB | Preserve Android pending native boot evidence |
 | [Xiaomi citrus](devices/xiaomi-citrus/README.md) | Pending | Collect separate evidence |
 
 Start with [compatibility](docs/compatibility.md), then review the [architecture](docs/architecture.md) and [pilot prerequisites](docs/installation.md). For operational issues see [troubleshooting](docs/troubleshooting.md) and [recovery](docs/recovery.md).

@@ -12,3 +12,5 @@
 Read the [inspection summary](../reports/public/samsung-p3q.md). Carrier access and bootloader authorization are independent. Never apply Exynos SM-G998B images to p3q.
 
 Before claiming a native port, require repeatable cold boot, CPU scaling, RAM stability, safe storage mounts, USB role switching, Wi-Fi reconnect, Ethernet testing, charging, battery telemetry, thermal protection and unattended SSH recovery. Record each result independently. Chipset support alone cannot establish these properties.
+
+[Phase 9 source review](../reports/public/phase-9-native-linux.md) covers the US kernel configuration, board overlays and evidence required to reopen native installation.

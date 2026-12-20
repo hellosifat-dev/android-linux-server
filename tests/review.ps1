@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 Set-Location "$PSScriptRoot/.."
 $files = @(git ls-files)
 if ($LASTEXITCODE -or !$files.Count) { throw 'Empty or unreadable index' }
-foreach ($path in 'private/raw.md','reports/raw.md','config/network.yaml','.env.production','id_ed25519','backup.pem','device.log','boot.img','board.dtbo','module.ko','test.elf','firmware.tar.md5') {
+foreach ($path in 'private/raw.md','reports/raw.md','config/network.yaml','.env.production','id_ed25519','backup.pem','device.log','boot.img','guest.qcow2','vmlinux','board.dtbo','module.ko','test.elf','firmware.tar.md5') {
     git check-ignore -q -- $path
     if ($LASTEXITCODE) { throw "Missing exclusion for $path" }
 }
@@ -15,7 +15,7 @@ $patterns = @(
     '[\w.+-]+@[\w.-]+\.[a-z]{2,}', 'https?://[^/\s]+@', '[A-Z]:\\Users\\'
 )
 foreach ($file in $files) {
-    if ($file -notmatch '(^LICENSE$|^\.git(ignore|attributes)$|\.md$|^tests/review\.ps1$|^tests/p3q_dt\.py$)') {
+    if ($file -notmatch '(^LICENSE$|^\.git(ignore|attributes)$|\.md$|^tests/review\.ps1$|^tests/p3q_dt\.py$|^scripts/linux/boot_trixie\.py$)') {
         throw "Review file type and licensing before extending policy for $file"
     }
     $body = (git show ":$file") -join [Environment]::NewLine

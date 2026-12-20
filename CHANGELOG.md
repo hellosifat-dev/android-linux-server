@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Phase 11 · 2026-12-21
+
+- Added a checksum-pinned QEMU launcher and ARM64 lab instructions.
+- Verified Debian 13.8 serial login, systemd job execution and TCP loopback in a disposable guest.
+- Built and checked an experimental US p3q ARM64 kernel Image and tested five Debian configuration options separately.
+- Rechecked all 21 board combinations using the full CVCG source tree.
+
 ### Phase 10 · 2026-12-21
 
 - Added an offline Python test for three Lahaina bases and seven US p3q overlays.

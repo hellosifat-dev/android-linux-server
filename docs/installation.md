@@ -2,6 +2,8 @@
 
 There is no installer or runnable service yet. Repository checks require Git and PowerShell 7 only. Follow [Contributing](../CONTRIBUTING.md) to run them.
 
+For an isolated Debian guest or a kernel cross-build, see the [ARM64 lab guide](arm64-lab.md). Neither test requires a USB device.
+
 ## Read-only inspection
 
 Use trusted [Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools) on a computer authorized by the device owner. Attach one USB device. Keep all terminal output local. The device list includes identifiers.

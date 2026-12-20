@@ -55,3 +55,13 @@ node_modules/
 *.ko
 *.o
 *.elf
+
+# Virtual machine and kernel build outputs
+*.qcow2*
+*.raw
+*.iso
+*.fd
+Image
+vmlinux
+.config
+Module.symvers

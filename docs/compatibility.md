@@ -16,3 +16,5 @@ Before claiming a native port, require repeatable cold boot, CPU scaling, RAM st
 [Phase 9 source review](../reports/public/phase-9-native-linux.md) covers the US kernel configuration, board overlays and evidence required to reopen native installation.
 
 [Phase 10 offline tests](../reports/public/phase-10-arm64.md) confirm structural overlay merges for CVCG. The stock configuration lacks devtmpfs and file handles required by systemd 257.
+
+[Phase 11](../reports/public/phase-11-virtual-boot.md) confirms Debian 13.8 boots on QEMU virt with Debian's kernel. This test does not establish SM-G998U boot compatibility.
